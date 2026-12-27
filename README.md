@@ -109,7 +109,7 @@ flutter run
 flutter build apk --release
 ```
 
-Hasilnya ada di `build/app/outputs/flutter-apk/app-release.apk`. Coba pasang di HP sungguhan sebelum dikumpulkan.
+Hasilnya ada di `build/app/outputs/flutter-apk/app-release.apk`.
 
 Catatan: nama aplikasi di launcher bisa diubah lewat `android:label` di `android/app/src/main/AndroidManifest.xml`.
 
